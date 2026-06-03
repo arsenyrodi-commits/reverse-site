@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REVERSE — тепло для посёлка без котельной и капзатрат</title>
+<meta name="description" content="REVERSE строит и обслуживает собственный энергоцентр в вашем коттеджном посёлке. Готовое теплоснабжение как услуга: ноль капзатрат, тариф ниже рынка, запуск без дефицита мощности.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===================== ШАПКА ===================== -->
+<header class="topbar">
+  <a href="#top" class="brand">
+    <span class="logo">REVERSE</span>
+    <span class="tagline">энергоцентр для вашего посёлка</span>
+  </a>
+  <nav class="nav">
+    <a href="#problem">Проблема</a>
+    <a href="#how">Как работает</a>
+    <a href="#calc">Расчёт</a>
+    <a href="#faq">Вопросы</a>
+    <a href="#invest">Инвесторам</a>
+  </nav>
+  <a href="#contact" class="btn btn-fire btn-sm">Обсудить пилот</a>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="top">
+  <div class="hero-text">
+    <div class="eyebrow">Теплоснабжение как услуга · B2B для девелоперов</div>
+    <h1>Тёплый посёлок<br><span class="grad">без котельной и без ваших капзатрат</span></h1>
+    <p class="lead">
+      REVERSE проектирует, строит и обслуживает собственный энергоцентр прямо в вашем
+      посёлке. Вы получаете готовое теплоснабжение как услугу — без капитальных вложений
+      в котельную и сети, с тарифом для жителей ниже рынка и с запуском, который не упирается
+      в дефицит сетевой мощности. Инженерные и регуляторные риски остаются на операторе.
+    </p>
+    <div class="hero-cta">
+      <a href="#calc" class="btn btn-fire">Рассчитать экономию</a>
+      <a href="#how" class="btn btn-ghost">Как это работает</a>
+    </div>
+    <ul class="chips">
+      <li>0 ₽ ваших капзатрат</li>
+      <li>тариф ниже рынка</li>
+      <li>без ожидания мощности</li>
+      <li>эксплуатация на операторе</li>
+    </ul>
+  </div>
+  <div class="hero-img">
+    <img src="img/hero.png" alt="Чип превращается в тепло для дома" loading="eager">
+  </div>
+</section>
+
+<!-- ===================== УЗНАЁТЕ СЕБЯ? (боль) ===================== -->
+<section class="section" id="problem">
+  <div class="section-head">
+    <h2>Строите посёлок и упёрлись в энергетику?</h2>
+    <p class="section-sub">Знакомая картина для девелопера малоэтажного жилья в Московском регионе.</p>
+  </div>
+  <div class="pain-grid">
+    <div class="pain">
+      <div class="pain-ico">⚡</div>
+      <h3>Дефицита мощности</h3>
+      <p>Сети перегружены, а подключение нового посёлка затягивается на месяцы и годы и требует дорогих согласований.</p>
+    </div>
+    <div class="pain">
+      <div class="pain-ico">💸</div>
+      <h3>Дорогое техприсоединение</h3>
+      <p>Плата за присоединение и прокладка газа на дефицитной территории съедают бюджет ещё до старта продаж.</p>
+    </div>
+    <div class="pain">
+      <div class="pain-ico">🏭</div>
+      <h3>Котельная — это капзатраты</h3>
+      <p>Своя котельная и теплосети — крупные единовременные вложения, отдельная эксплуатирующая организация и аварийные риски.</p>
+    </div>
+    <div class="pain">
+      <div class="pain-ico">📉</div>
+      <h3>Тепло тормозит продажи</h3>
+      <p>Стоимость теплоснабжения ложится в цену дома и в платёжки жителей — посёлок проигрывает в привлекательности.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КАК ЭТО РАБОТАЕТ ===================== -->
+<section class="section alt" id="how">
+  <div class="section-head">
+    <h2>Одна энергия работает дважды</h2>
+    <p class="section-sub">
+      Газопоршневая установка вырабатывает электричество и тепло. Электричество идёт не в сеть,
+      а на собственный вычислительный центр в жидкостном охлаждении — и он отдаёт почти всю
+      энергию обратно в виде тепла. В сумме энергоцентр греет ваш посёлок, а доход от вычислений
+      позволяет держать тариф ниже рынка.
+    </p>
+  </div>
+
+  <div class="flow">
+    <div class="node"><div class="ico">🔥</div><b>Газ</b><span>топливо</span></div>
+    <div class="arrow">→</div>
+    <div class="node accent-fire"><div class="ico">⚙️</div><b>ГПУ ≈1 МВт</b><span>электричество + тепло</span></div>
+    <div class="arrow">→</div>
+    <div class="node accent-blue"><div class="ico">🧊</div><b>Вычисления</b><span>иммерсия, доход</span></div>
+    <div class="arrow">→</div>
+    <div class="node accent-heat"><div class="ico">♨️</div><b>Тепло ≈2,12 МВт</b><span>в теплосеть</span></div>
+    <div class="arrow">→</div>
+    <div class="node"><div class="ico">🏡</div><b>Посёлок</b><span>отопление и ГВС</span></div>
+  </div>
+
+  <figure class="arch">
+    <img src="img/architecture.png" alt="Архитектура энергоцентра REVERSE: газ → ГПУ → вычисления → тепло → посёлок">
+  </figure>
+
+  <p class="micro-note">
+    Себестоимость собственного электричества — около 2,37 ₽/кВт·ч против 6–8 ₽/кВт·ч из сети.
+    Именно поэтому тепло выходит дешевле, а посёлок не зависит от перегруженных сетей.
+  </p>
+</section>
+
+<!-- ===================== ЧТО ВЫ ПОЛУЧИТЕ ===================== -->
+<section class="section" id="value">
+  <div class="section-head">
+    <h2>Что получает девелопер</h2>
+  </div>
+  <div class="value-grid">
+    <div class="vcard">
+      <div class="vnum">01</div>
+      <h3>Ноль капитальных затрат</h3>
+      <p>Энергоцентр, теплосети и автоматику финансирует и строит оператор. Вы не вкладываете в котельную ни рубля.</p>
+    </div>
+    <div class="vcard">
+      <div class="vnum">02</div>
+      <h3>Тариф ниже рынка</h3>
+      <p>Целевой тариф 2800 ₽/Гкал против 2800–3400 ₽/Гкал «альтернативной котельной». Сильный аргумент при продаже домов.</p>
+    </div>
+    <div class="vcard">
+      <div class="vnum">03</div>
+      <h3>Запуск без дефицита</h3>
+      <p>Мощность вырабатывается на месте, а не изымается из перегруженной сети. Посёлок выходит на рынок быстрее.</p>
+    </div>
+    <div class="vcard">
+      <div class="vnum">04</div>
+      <h3>Риски на операторе</h3>
+      <p>Эксплуатация, аварии, обновление оборудования и весь комплаенс — зона ответственности REVERSE по договору с SLA.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КАЛЬКУЛЯТОР (aha) ===================== -->
+<section class="section alt" id="calc">
+  <div class="section-head">
+    <h2>Посчитайте выгоду для своего посёлка</h2>
+    <p class="section-sub">Подвигайте параметры — цифры пересчитаются сразу.</p>
+  </div>
+
+  <div class="calc">
+    <div class="controls">
+      <label>Домов в посёлке: <b id="o-homes">100</b></label>
+      <input type="range" id="i-homes" min="30" max="400" step="10" value="100">
+
+      <label>Тепловая нагрузка на дом: <b id="o-kw">15</b> кВт</label>
+      <input type="range" id="i-kw" min="8" max="30" step="1" value="15">
+
+      <label>Целевой тариф на тепло: <b id="o-tariff">2800</b> ₽/Гкал</label>
+      <input type="range" id="i-tariff" min="2200" max="3400" step="50" value="2800">
+
+      <label class="check">
+        <input type="checkbox" id="i-amen" checked>
+        <span>Круглогодичная инфраструктура (спа, бассейны, бани, тёплые гаражи) — снимает вопрос «а летом?»</span>
+      </label>
+    </div>
+
+    <div class="results">
+      <div class="rescard fire">
+        <span class="lbl">Экономия девелопера на котельной и сетях</span>
+        <span class="val" id="r-capex">≈ 50 млн ₽</span>
+        <span class="sub2">эти капзатраты берёт на себя оператор</span>
+      </div>
+      <div class="rescard blue">
+        <span class="lbl">Экономия жителей на тепле</span>
+        <span class="val" id="r-save">12 %</span>
+        <span class="sub2" id="r-save2"></span>
+      </div>
+      <div class="rescard">
+        <span class="lbl">Энергетика посёлка</span>
+        <span class="val" id="r-power">2.12 МВт</span>
+        <span class="sub2" id="r-cover">покрывается одним энергоцентром</span>
+      </div>
+      <a href="#contact" class="btn btn-fire wide">Получить расчёт под свой проект</a>
+      <p class="calc-foot">Нужна детальная инвестиционная модель с NPV, IRR и окупаемостью? Покажем на встрече.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== СОМНЕНИЯ (барьеры) ===================== -->
+<section class="section" id="faq">
+  <div class="section-head">
+    <h2>Логичные сомнения — и честные ответы</h2>
+  </div>
+  <div class="faq">
+    <details>
+      <summary>«Это же майнинг — а это вообще законно и безопасно для жителей?»</summary>
+      <p>
+        Вся вычислительная деятельность замкнута на операторе — ООО, включённом в реестр операторов
+        майнинговой инфраструктуры по 221-ФЗ. Это «регуляторный фаервол»: налоги, отчётность и комплаенс
+        несёт REVERSE, а девелопер и жители получают только тепловую услугу и никакими обязанностями
+        майнера не обременены.
+      </p>
+    </details>
+    <details>
+      <summary>«А летом, когда тепло не нужно, что с этим оборудованием?»</summary>
+      <p>
+        Энергоцентр рассчитан на круглогодичных потребителей: горячее водоснабжение, спа, бассейны, бани,
+        тёплые гаражи, подогрев водоёма. Плюс вычислительную нагрузку можно регулировать, а на перспективу —
+        получать из тепла холод (тригенерация).
+      </p>
+    </details>
+    <details>
+      <summary>«Это надёжно или эксперимент на наших жителях?»</summary>
+      <p>
+        В основе — серийное, технологически зрелое оборудование: газопоршневые установки и иммерсионное
+        охлаждение. Критичные узлы резервируются, работает удалённый мониторинг 24/7, есть склад запчастей
+        и сценарии безопасного режима. Бесперебойность теплоснабжения — наше договорное обязательство (SLA).
+      </p>
+    </details>
+    <details>
+      <summary>«А если оборудование устареет или рынок вычислений просядет?»</summary>
+      <p>
+        Тепло — это стабильный якорь дохода, оно нужно посёлку всегда. Если доходность вычислений падает,
+        нагрузку можно переориентировать на другие задачи (ИИ, рендеринг, высокопроизводительные вычисления).
+        Обновление парка оборудования заложено в нашу модель — и это забота оператора, а не девелопера.
+      </p>
+    </details>
+  </div>
+</section>
+
+<!-- ===================== СРАВНЕНИЕ (увольняем конкурентов) ===================== -->
+<section class="section alt" id="compare">
+  <div class="section-head">
+    <h2>Почему не привычные варианты</h2>
+  </div>
+  <div class="table-wrap">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th>Решение</th>
+          <th>Капзатраты девелопера</th>
+          <th>Сроки и мощность</th>
+          <th>Риски и эксплуатация</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Подключение к внешним сетям / газу</td>
+          <td>Высокая плата за присоединение</td>
+          <td>Долго, упирается в дефицит</td>
+          <td>Зависимость от РСО</td>
+        </tr>
+        <tr>
+          <td>Собственная котельная и теплосети</td>
+          <td>Крупный CAPEX</td>
+          <td>Своя стройка и согласования</td>
+          <td>Эксплуатация и аварии на вас</td>
+        </tr>
+        <tr>
+          <td>Электроотопление домов</td>
+          <td>Ниже, но...</td>
+          <td>Пиковая нагрузка на сеть</td>
+          <td>Дорогой тариф для жителей</td>
+        </tr>
+        <tr class="win">
+          <td><b>Энергоцентр REVERSE</b></td>
+          <td><b>0 ₽</b> — финансирует оператор</td>
+          <td>Мощность на месте, быстрый старт</td>
+          <td>Риски и SLA на операторе</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===================== ИНВЕСТОРАМ ===================== -->
+<section class="section invest" id="invest">
+  <div class="invest-inner">
+    <div class="invest-text">
+      <div class="eyebrow">Инвесторам</div>
+      <h2>Энергетический актив с двумя потоками дохода</h2>
+      <p>
+        Пилотный энергоцентр — это понятная экономика: продажа тепла как стабильный якорь плюс
+        выручка вычислительного контура, который субсидирует тариф. Регуляторный фаервол снимает
+        юридический риск, а сценарный анализ показывает устойчивость даже при падении доходности вычислений.
+      </p>
+      <a href="#contact" class="btn btn-ghost">Запросить модель и условия</a>
+    </div>
+    <div class="invest-kpis">
+      <div class="kpi"><span class="kpi-val">≈5 лет</span><span class="kpi-lbl">окупаемость</span></div>
+      <div class="kpi"><span class="kpi-val">≈20 %</span><span class="kpi-lbl">IRR</span></div>
+      <div class="kpi"><span class="kpi-val">+36 млн</span><span class="kpi-lbl">NPV (25 лет)</span></div>
+      <div class="kpi"><span class="kpi-val">2 потока</span><span class="kpi-lbl">тепло + вычисления</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КОНТАКТ ===================== -->
+<section class="section contact" id="contact">
+  <div class="section-head">
+    <h2>Обсудим энергоцентр для вашего посёлка</h2>
+    <p class="section-sub">Оставьте контакт — вернёмся с расчётом под ваш проект и условиями пилота.</p>
+  </div>
+  <form class="lead-form" id="leadForm">
+    <div class="field">
+      <label for="f-name">Как к вам обращаться</label>
+      <input id="f-name" type="text" placeholder="Имя" required>
+    </div>
+    <div class="field">
+      <label for="f-org">Посёлок / компания</label>
+      <input id="f-org" type="text" placeholder="Например, КП «Сосны» / ООО «Девелопер»">
+    </div>
+    <div class="field">
+      <label for="f-homes">Домов в посёлке</label>
+      <input id="f-homes" type="number" min="0" placeholder="100">
+    </div>
+    <div class="field">
+      <label for="f-contact">Телефон или e-mail для связи</label>
+      <input id="f-contact" type="text" placeholder="+7 ... / mail@..." required>
+    </div>
+    <div class="field field-wide">
+      <label for="f-msg">Комментарий</label>
+      <textarea id="f-msg" rows="3" placeholder="Коротко о проекте и сроках"></textarea>
+    </div>
+    <button type="submit" class="btn btn-fire wide">Отправить заявку</button>
+    <p class="form-hint" id="formHint">Нажимая «Отправить», вы соглашаетесь на обработку контактных данных для ответа на заявку.</p>
+  </form>
+</section>
+
+<!-- ===================== ПОДВАЛ ===================== -->
+<footer class="foot">
+  <div class="foot-brand"><span class="logo">REVERSE</span></div>
+  <p>Модульный вычислительно-энергетический центр для автономного теплоснабжения коттеджных посёлков.</p>
+  <p class="foot-small">© 2026 REVERSE. Оператор энергетической инфраструктуры (221-ФЗ).</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
